@@ -22,4 +22,4 @@ function feedall(num)
 	end
 end
 
-feedall(10000000)
+feedall(37500000)
